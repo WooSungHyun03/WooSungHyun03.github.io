@@ -41,10 +41,14 @@
         </div>
         <div class="profile-photo">
           <img
-            src="images/favicon/SunghyunWoo.png"
+            src="images/portrait-440.webp"
+            srcset="images/portrait-180.webp 180w, images/portrait-220.webp 220w,
+                    images/portrait-360.webp 360w, images/portrait-440.webp 440w,
+                    images/portrait-660.webp 660w"
+            sizes="(max-width: 650px) 180px, 220px"
             alt="Portrait of Sunghyun Woo"
-            width="310"
-            height="310"
+            width="440"
+            height="440"
           >
         </div>
       </header>
@@ -54,6 +58,30 @@
       <section class="section" aria-labelledby="publications-heading">
         <h2 id="publications-heading">Publications</h2>
         <div class="publication-list">
+          <article class="publication">
+            <a
+              class="publication-thumbnail"
+              href="images/KITS-2026Fall.png"
+              aria-label="View the full-size ERP rendering comparison"
+            >
+              <img
+                src="images/KITS-2026Fall.png"
+                alt="Ground truth and renderings from gsplat360, ODGS, OmniGS and UniTriSplat for two street views"
+                loading="lazy"
+              >
+            </a>
+            <div class="publication-details">
+              <span class="papertitle">Comparative Performance Analysis of ERP Rendering for 360° Representation of 3D Gaussian Scenes</span>
+              <p class="authors"><strong>Sunghyun Woo</strong> (Advisor: Prof. Jeongil Seo)</p>
+              <p class="venue">
+                <em>Fall Conference of the Korean Society of Intelligent Transport Systems</em>, 2026
+              </p>
+              <p class="paper-links">
+                <a href="#kits-2026-award">Encouragement Award, Undergraduate Paper Competition</a>
+              </p>
+            </div>
+          </article>
+
           <article class="publication" style="background-color: #ffffd0;">
             <a
               class="publication-thumbnail"
@@ -262,6 +290,15 @@
             </div>
 
             <p>Dong-A University (2-1; GPA: 4.5/4.5)</p>
+          </article>
+
+          <article class="entry award">
+            <div class="entry-heading">
+              <h3 id="kits-2026-award">Encouragement Award, Undergraduate Paper Competition</h3>
+              <span class="entry-date">Fall 2026</span>
+            </div>
+
+            <p>Fall Conference of the Korean Society of Intelligent Transport Systems</p>
           </article>
 
           <article class="entry award">
