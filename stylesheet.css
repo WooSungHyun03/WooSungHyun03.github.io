@@ -84,7 +84,7 @@ body {
   background: #fff;
   font-family: 'Lato', Verdana, Helvetica, sans-serif;
   font-size: 14px;
-  line-height: 1.55;
+  line-height: normal;
 }
 
 a {
@@ -116,14 +116,12 @@ h2 {
   margin: 0 0 14px;
   font-size: 22px;
   font-weight: 400;
-  line-height: 1.25;
 }
 
 h3 {
   margin: 0;
   font-size: 15px;
   font-weight: 700;
-  line-height: 1.4;
 }
 
 strong {
@@ -132,14 +130,14 @@ strong {
 
 .page {
   width: 100%;
-  max-width: 850px;
+  max-width: 800px;
   margin: 0 auto;
   padding: 0 20px;
 }
 
 .intro {
   display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(190px, 0.8fr);
+  grid-template-columns: minmax(0, 1fr) min(32vw, 256px);
   gap: 30px;
   align-items: center;
   padding: 36px 16px 28px;
@@ -153,7 +151,6 @@ strong {
   margin: 0 0 20px;
   font-size: 32px;
   font-weight: 400;
-  line-height: 1.15;
   text-align: center;
 }
 
@@ -179,7 +176,7 @@ strong {
 .profile-photo img {
   display: block;
   width: 100%;
-  max-width: 220px;
+  max-width: 256px;
   height: auto;
   aspect-ratio: 1;
   border-radius: 50%;
@@ -199,7 +196,8 @@ strong {
 
 .publication {
   display: grid;
-  grid-template-columns: minmax(168px, calc(23% + 18px)) minmax(0, 77%);
+  /* Preserve the original 179px desktop thumbnail and its left inset. */
+  grid-template-columns: clamp(168px, 25vw, 197px) minmax(0, 1fr);
   gap: 18px;
   align-items: center;
   padding: 10px 0;
@@ -233,10 +231,6 @@ strong {
 .venue,
 .paper-links {
   margin: 3px 0 0;
-}
-
-.paper-links {
-  line-height: 1.3;
 }
 
 .author-note {
