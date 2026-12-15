@@ -249,6 +249,23 @@ strong {
   padding: 5px 0 2px;
 }
 
+.affiliation {
+  display: grid;
+  grid-template-columns: clamp(48px, 10vw, 68px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(12px, 2vw, 20px);
+}
+
+.affiliation-logo {
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.m4ml-logo {
+  /* Show only the left emblem of the 1848 × 446 lab wordmark. */
+  background: url("images/m4ml.png") 2.6% center / 420% auto no-repeat;
+}
+
 .entry-heading {
   display: flex;
   gap: 16px;
