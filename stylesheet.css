@@ -258,12 +258,8 @@ strong {
 
 .affiliation-logo {
   width: 100%;
+  height: auto;
   aspect-ratio: 1;
-}
-
-.m4ml-logo {
-  /* Show only the left emblem of the 1848 × 446 lab wordmark. */
-  background: url("images/m4ml.png") 2.6% center / 420% auto no-repeat;
 }
 
 .entry-heading {
