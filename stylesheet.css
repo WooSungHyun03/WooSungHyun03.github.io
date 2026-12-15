@@ -193,7 +193,7 @@ strong {
 }
 
 #research-heading {
-  margin: 5px 0 9px;
+  margin: 5px 0 8px;
 }
 
 .publication-list {
@@ -220,6 +220,10 @@ strong {
   width: 100%;
   height: 145px;
   object-fit: contain;
+}
+
+.publication:first-child .publication-thumbnail img {
+  height: auto;
 }
 
 .publication-details {
