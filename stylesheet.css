@@ -192,6 +192,10 @@ strong {
   padding: 0 16px;
 }
 
+#research-heading {
+  margin: 5px 0 9px;
+}
+
 .publication-list {
   display: grid;
   gap: 8px;
@@ -311,6 +315,10 @@ strong {
 
   .profile-photo img {
     max-width: 180px;
+  }
+
+  #research-heading {
+    margin: 7px 0;
   }
 
   .publication {
